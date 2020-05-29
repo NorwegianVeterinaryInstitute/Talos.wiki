@@ -12,3 +12,5 @@ let's debunk this command to understand what is done.
 * `-profile local` : specificies if the script is run via a `local` computer, or via a cluster using `slurm`.
 * `-resume` : This tells nextflow to check if the job has already been run before, so it will not redo all steps in the pipeline if that is the case.
 
+In the same way we can also run the second script:
+`nextflow run 02 -c configuration_files/user_config_file -profile local -resume`
