@@ -23,3 +23,6 @@ Hulk version 1.0.0
 Kraken version 2   
 
 Note: the software will be installed inside the work directory, which is specified in the `nextflow.config` file, in a folder called conda. Once installed, it only needs to be installed when the work directory is deleted or cleaned. 
+
+# Download this software.
+To install this software simply clone this repository or download the zip archive
