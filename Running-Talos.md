@@ -14,4 +14,4 @@ let's debunk this command to understand what is done.
 
 In the same way we can also run the second script:
 
-`nextflow run 02 -c configuration_files/user_config_file -profile local -resume`
+`nextflow run 02_simple_run.nf -c configuration_files/user_config_file -profile local -resume`
