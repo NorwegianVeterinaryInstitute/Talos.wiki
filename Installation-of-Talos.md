@@ -9,7 +9,8 @@ Java 8 (necessary for Nextflow.io)
 Nextflow.io (obtain from here: [Nextflow getting started](https://www.nextflow.io/index.html#GetStarted))
 
 ### Software tools inside Talos
-Software that the pipeline uses is installed automatically using conda inside the workflow.
+Software that the pipeline uses is installed automatically using conda inside the workflow using the script: `00_set_up_environments.nf`.
+See the running page for instructions on how to run the script
 
 Fastqc version 0.11.8   
 Multiqc version 1.6   
